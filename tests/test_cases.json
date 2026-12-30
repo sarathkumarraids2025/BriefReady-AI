@@ -1,0 +1,36 @@
+[
+  {
+    "id": "ecommerce_vague",
+    "input": "Build a modern e-commerce website with login and online payment. Complete it quickly.",
+    "expected_cleared_contains": ["E-Commerce", "Login", "Online Payment"],
+    "expected_unclear_contains": ["modern", "quickly"],
+    "expected_missing_contains": ["Payment Gateway", "Deadline", "Pages", "Acceptance Criteria"],
+    "must_not_invent": ["Razorpay", "Stripe", "3 days"]
+  },
+  {
+    "id": "agriculture_en",
+    "input": "Build an agriculture marketplace for farmers and retailers.",
+    "expected_language": "en",
+    "expected_domain": "agritech",
+    "expected_cleared_contains": ["Agriculture Marketplace", "Farmers"]
+  },
+  {
+    "id": "agriculture_ta",
+    "input": "விவசாயிகள் மற்றும் வியாபாரிகளுக்கான ஒரு ஆன்லைன் சந்தையை உருவாக்க வேண்டும்.",
+    "expected_language": "ta",
+    "expected_domain": "agritech",
+    "expected_cleared_contains": ["Agriculture Marketplace", "Farmers"]
+  },
+  {
+    "id": "agriculture_tanglish",
+    "input": "Farmers and retailers use panna oru agriculture marketplace create pannanum.",
+    "expected_language": "tanglish",
+    "expected_domain": "agritech",
+    "expected_cleared_contains": ["Agriculture Marketplace", "Farmers"]
+  },
+  {
+    "id": "conflict_auth_guest",
+    "input": "Only registered users can access the platform. Visitors should browse products without logging in.",
+    "expected_conflict_contains": "Authentication vs. Guest Browsing"
+  }
+]
